@@ -4,10 +4,10 @@ from telebot import types
 
 # 1. BotFather dan olgan tokeningizni qo'shtirnoq ichiga yozing:
 # Masalan: TOKEN = "123456789:AAH..."
-TOKEN = os.getenv("BOT_TOKEN", "BU_YERGA_BOT_TOKENINGIZNI_YOZING")
+TOKEN = os.getenv("BOT_TOKEN", "9061499234:AAGkWqB8nSMfgoHAzo8SAUPjDPf_nA2mrtM")
 
 # 2. Zakazlar kelishi kerak bo'lgan o'zingizning Telegram ID raqamingizni yozing:
-# Masalan: ADMIN_ID = 987654321
+# Masalan: ADMIN_ID = 8076757206
 ADMIN_ID_RAW = os.getenv("ADMIN_ID", "0")
 ADMIN_ID = int(ADMIN_ID_RAW) if str(ADMIN_ID_RAW).isdigit() else 0
 
